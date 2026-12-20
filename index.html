@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Naseem Book Binding House — website prototype</title>
+<meta name="claude:search" content="Desktop website prototype for a Delhi NCR book binding and printing shop. Click through Home, Services, four service pages, Work gallery, How it works, About and Contact. Warm paper-and-ink look with one red accent, expanding photo gallery, quote form that prepares a WhatsApp message.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Libre+Caslon+Text&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a href="#main" class="sr" style="position:absolute;left:-9999px">Skip to content</a>
+<header class="hdr" id="hdr"><div class="wrap">
+  <a class="logo" href="#home">Naseem Book Binding House</a>
+  <nav class="nav" aria-label="Main">
+    <a href="#services" data-nav="services">Services</a><a href="#work" data-nav="work">Work</a>
+    <a href="#how-it-works" data-nav="how-it-works">How it works</a><a href="#about" data-nav="about">About</a><a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+  <a class="tel" href="tel:+919268489076">+91 92684 89076</a>
+  <a class="btn primary sm" href="#contact">Get a quote</a>
+</div></header>
+<main id="main" tabindex="-1"></main>
+<footer class="ftr"><div class="wrap">
+  <div class="cols">
+    <div><h3>Naseem Book Binding House</h3><p class="small">Book binding and printing, Delhi NCR.</p><p style="margin-top:16px">Phone and WhatsApp<br><a href="tel:+919268489076"><b>+91 92684 89076</b></a></p><p class="small" style="margin-top:12px">Address and hours: to be confirmed</p></div>
+    <div><h3>Pages</h3><ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h3>Services</h3><ul id="f-svc"></ul></div>
+  </div>
+  <p class="small legal">Prototype. Copy, prices, hours and address are drafts to be confirmed with the shop. Photos are stand-ins until the shop's own are added.</p>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous photo">←</button><img id="lb-img" alt=""><button class="nx" aria-label="Next photo">→</button><div class="t" id="lb-t"></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>
